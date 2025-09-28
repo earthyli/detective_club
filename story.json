@@ -1,0 +1,55 @@
+{
+  "start": {
+    "text": "夜深人靜，你來到一宗命案現場。首先要調查邊個？",
+    "background": "bg_japan.jpg",
+    "character": "detective.png",
+    "choices": [
+      {
+        "text": "質問管家",
+        "next": "butler"
+      },
+      {
+        "text": "詢問女僕",
+        "next": "maid"
+      }
+    ]
+  },
+  "butler": {
+    "text": "管家一臉慌張，回答支支吾吾。你覺得佢有重大嫌疑。",
+    "background": "bg_japan.jpg",
+    "character": "butler.png",
+    "choices": [
+      {
+        "text": "指證管家",
+        "next": "ending_win"
+      },
+      {
+        "text": "繼續調查",
+        "next": "ending_fail"
+      }
+    ]
+  },
+  "maid": {
+    "text": "女僕冷靜地描述案發經過，提供咗新線索。",
+    "background": "bg_room.jpg",
+    "character": "maid.png",
+    "choices": [
+      {
+        "text": "追查線索",
+        "next": "ending_fail"
+      }
+    ]
+  },
+  "ending_win": {
+    "text": "🔍 你成功揭穿管家嘅謊言，真兇伏法！",
+    "background": "bg_police.jpg",
+    "character": "",
+    "choices": []
+  },
+  "ending_fail": {
+    "text": "❌ 調查方向錯誤，真兇逃之夭夭...",
+    "background": "bg_dark.jpg",
+    "character": "",
+    "choices": []
+  }
+}
